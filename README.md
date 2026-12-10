@@ -5,6 +5,17 @@ A security engineering case study on extracting large log datasets from Wazuh / 
 **Scope:** Python · PowerShell · Linux · OpenSSH · OpenSearch · Wazuh  
 **Project status:** Implemented and operationally tested in an internal environment. This repository documents the design, not the production implementation.
 
+## Engineering ownership
+
+My responsibilities covered the complete engineering lifecycle:
+
+- Requirements analysis and architectural design
+- Python and PowerShell implementation
+- Security architecture and access control
+- Data integrity and performance validation
+- SIEM integration and detection engineering
+- Operational deployment, documentation and maintenance
+
 ## The problem
 
 A routine request from an administrator exposed a gap between interactive log exploration and bulk data extraction. The existing Discover workflow could retrieve small responses, but was not suitable for exporting millions of records for investigation or offline analysis.
