@@ -71,6 +71,8 @@ A particularly useful integration lesson was that a JSON event can pass decoder 
 - [Lessons learned](docs/lessons-learned.md)
 - [Benchmark methodology and limitations](benchmarks.md)
 
+
+
 ## Repository scope
 
 This is an independently authored description of an internal engineering project. Production source code, configurations, credentials, operational logs and organization-specific identifiers are not included. It is not a downloadable exporter or an official Wazuh project.
